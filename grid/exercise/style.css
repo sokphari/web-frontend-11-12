@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: cyan;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    flex-wrap: wrap;
+    grid-template-rows: 400px 400px;
+    gap: 10px;
+    padding: 20px 30px;
+}
+body .card{
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    background-color: blue;
+    border-radius: 20px;
+    & .chid-card{
+        width: 100%;
+        height: 50%;
+        background-color: red;
+        padding: 10px;
+        & img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    }
+}
+
+@media(max-width:1200px){
+    body{
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 15px;
+        grid-template-rows: 350px 350px 350px 350px ;
+    }
+    body .card{
+        width: 100%;
+        height: 100%;
+    }
+}
+@media(max-width:768px){
+    body{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 350px 350px 350px 350px ;
+    }
+    body .card{
+        width: 100%;
+        height: 100%;
+    }
+}
+@media(max-width:567px){
+    body{
+        grid-template-columns: 1fr; 
+        padding: 30px 40px ;
+        gap: 15px;
+        grid-template-rows: 350px 350px 350px 350px 350px 350px 350px 350px ;
+    }
+    body .card{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+
+    }
+}

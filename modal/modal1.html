@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.css">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+    * {
+        font-family: "Kantumruy Pro", sans-serif;
+    }
+</style>
+
+<body>
+    <div class="container mt-5">
+        <div class="d-flex justify-content-between fw-bold">
+            <h1>បញ្ជីឈ្មោះសិស្ស</h1>
+            <button class="btn btn-primary fs-5" data-bs-toggle="modal" data-bs-target="#plzClick"> ➕ ​បន្ថែមសិស្ស</button>
+        </div>
+        <div class="container mt-3 p-0">
+            <table class="table table-bordered align-middle text-center">
+                <thead>
+                    <tr>
+                        <th>ST#</th>
+                        <th>ឈ្មោះ</th>
+                        <th>ភេទ</th>
+                        <th>ថ្នាក់</th>
+                        <th>មុខវិជ្ជា</th>
+                        <th>រូបភាព</th>
+                        <th>សកម្មភាព</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ST001</td>
+                        <td>Vannat</td>
+                        <td>Male</td>
+                        <td>Web Fronted</td>
+                        <td>HTML,JS,REACT.JS</td>
+                        <td><img width="80" height="80" src="https://i.pinimg.com/736x/53/4a/dd/534add4959b3b68e2c56e73484e99465.jpg" alt=""></td>
+                        <td>
+                            <button class="btn text-light btn-warning">កែប្រែ</button>
+                            <button class="btn btn-danger">លុប</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST002</td>
+                        <td>Samarita</td>
+                        <td>Female</td>
+                        <td>Web Backend</td>
+                        <td>PHP,Python</td>
+                        <td><img width="80" height="80" style="border-radius: 50%;" src="https://i.pinimg.com/1200x/88/e6/fc/88e6fcc36f1d145533d512267d24057c.jpg" alt=""></td>
+                        <td>
+                            <button class="btn text-light btn-warning">កែប្រែ</button>
+                            <button class="btn btn-danger">លុប</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST003</td>
+                        <td>Kakda</td>
+                        <td>Female</td>
+                        <td>Web Backend</td>
+                        <td>PHP,Python</td>
+                        <td><img width="80" height="80" style="border-radius: 50%;" src="https://i.pinimg.com/1200x/c4/ac/92/c4ac92ef9b26a467aa50de81517ee64f.jpg" alt=""></td>
+                        <td>
+                            <button class="btn text-light btn-warning">កែប្រែ</button>
+                            <button class="btn btn-danger">លុប</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST004</td>
+                        <td>Sokhong</td>
+                        <td>Male</td>
+                        <td>Digital</td>
+                        <td>PHP,Python</td>
+                        <td><img width="80" height="80" style="border-radius: 50%;" src="https://i.pinimg.com/1200x/9f/6b/0a/9f6b0ae86effaaf14b0c80cefb7ce061.jpg" alt=""></td>
+                        <td>
+                            <button class="btn text-light btn-warning">កែប្រែ</button>
+                            <button class="btn btn-danger">លុប</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST005</td>
+                        <td>lihong</td>
+                        <td>Female</td>
+                        <td>Cyber security</td>
+                        <td>Router config</td>
+                        <td><img width="80" height="80" style="border-radius: 50%;" src="https://i.pinimg.com/736x/8a/37/a7/8a37a7f404358ae8f6a8ae28074f4e98.jpg" alt=""></td>
+                        <td>
+                            <button class="btn text-light btn-warning">កែប្រែ</button>
+                            <button class="btn btn-danger">លុប</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST006</td>
+                        <td>Reaksmey</td>
+                        <td>Male</td>
+                        <td>Cyber security</td>
+                        <td>Router config</td>
+                        <td><img width="80" height="80" style="border-radius: 50%;" src="https://i.pinimg.com/1200x/ae/5e/ea/ae5eeaabf8f0d94f4ed925f196c063de.jpg" alt=""></td>
+                        <td>
+                            <button class="btn text-light btn-warning">កែប្រែ</button>
+                            <button class="btn btn-danger">លុប</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST007</td>
+                        <td>MengLy</td>
+                        <td>Male</td>
+                        <td>Cyber security</td>
+                        <td>Router config</td>
+                        <td><img width="80" height="80" style="border-radius: 50%;" src="https://i.pinimg.com/1200x/00/e7/bc/00e7bc99beec08d68784caa346301a25.jpg" alt=""></td>
+                        <td>
+                            <button class="btn text-light btn-warning">កែប្រែ</button>
+                            <button class="btn btn-danger">លុប</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Modal -->
+        <div class="modal fade" id="plzClick" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">បញ្ជូលព័ត៏មានសិស្ស 🧑‍🎓</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="#">
+                            <div class="form-group mb-3">
+                                <input type="text" class="form-control" placeholder="បញ្ជូលឈ្មោះពេញ">
+                            </div>
+                            <div class="form-group mb-3">
+                                <select  class="form-control">
+                                    <option value="" disabled selected>----ជ្រើសរើស ភេទ----</option>
+                                    <option value="">ប្រុស</option>
+                                    <option value="">ស្រី</option>
+                                </select>
+                            </div>
+                            <div class="form-group mb-3">
+                                <select  class="form-control">
+                                    <option value="" disabled selected>----ថ្នាក់រៀន----</option>
+                                    <option value="">Web Frontend</option>
+                                    <option value="">FullStack</option>
+                                    <option value="">Cyber security</option>
+                                    <option value="">Digital && Businness</option>
+                                </select>
+                            </div>
+                            <div class="form-group mb-3">
+                                <input type="checkbox"> Python 🐍
+                                <input type="checkbox"> Spring 🌷
+                                <input type="checkbox"> Laravel 🌹
+                                <input type="checkbox"> Asp.net #️⃣
+                            </div>
+                            <div class="form-group mb-3">
+                                <img src="https://i.pinimg.com/1200x/2d/f5/7f/2df57f77b47cdc3ec5bf952d78e07a44.jpg" style="width: 150px; height: 150px; border-radius: 50%;" alt="">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">បិទ</button>
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal" >រក្សាទុក</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="../bootstrap/js/bootstrap.js"></script>
+
+</html>

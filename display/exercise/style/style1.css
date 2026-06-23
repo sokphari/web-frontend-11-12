@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: gray;
+}
+body header{
+    width: 100%;
+    height: 20%;
+    background-color: rgb(255, 255, 255);
+}
+body main{
+    display: flex;
+    width: 100%;
+    height: 60%;
+    background-color: rgb(131, 35, 35) ;
+}
+body footer{
+    width: 100%;
+    height: 20%;
+    background-color: aliceblue;
+}
+body main aside{
+    width: 15%;
+    height: 100%;
+    background-color: rgb(129, 235, 23);
+}
+body main article{
+    width: 85%;
+    height: 100%;
+    background-color: rgb(255, 126, 35);
+}
+body main article .child-1{
+    width: 100%;
+    height: 50%;
+    background-color: red;
+}
+body main article .child-2{
+    display: flex;
+    width: 100%;
+    height: 50%;
+    background-color: rgb(160, 1, 133);
+}
+body main article .child-2 .content-1{
+    width: 50%;
+    height: 100%;
+    background-color: pink;
+} 
+body main article .child-2 .content-2{
+    width: 50%;
+    height: 100%;
+    background-color: aqua;
+}

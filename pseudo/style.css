@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box{
+    padding: 80px;
+    background-color: rgb(195, 181, 181) ;
+}
+.box h3{
+    font-size: 30px ;
+    text-align: center;
+    color: blue;
+}
+.box h3:hover{
+    color: rgb(34, 34, 118);
+    text-decoration: underline;
+}
+
+.box button{
+    padding: 20px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(251, 38, 74);
+}
+
+.box button:active{
+    background-color: rgb(245, 189, 8);
+}
+
+.box input{
+    padding: 15px;
+    /* border: none; */
+    outline:none ;
+}
+.box input:focus{
+    border: 1px solid rgb(25, 243, 25);
+}
+.box ul{
+    list-style-type: none;
+    font-weight: bold;
+}
+.box ul li:first-child{
+    color: white;
+}
+.box ul li:last-child{
+    color: orange;
+}
+.box ul li:nth-child(3){
+    color: rgb(54, 36, 136);
+}
